@@ -1,12 +1,13 @@
 {
 	"name": "com.akaitokuroi.indietoolkit",
 	"displayName":"indietoolkit",
-	"version": "0.1.1",
+	"version": "0.2.0",
 	"unity": "6000.3",
 	"unityRelease": "29f1",
 	"description": "Empty test package",
 	"dependencies": {
-		"com.unity.test-framework": "1.6.0"
+		"com.unity.test-framework": "1.6.0",
+		"com.unity.render-pipelines.core": "0.0.1-security"
 	},
 	"author": {
 		"name": "Nathan Actis",

@@ -1,7 +1,8 @@
 {
     "name": "Akaitokuroi.Indietoolkit.Editor",
     "references": [
-      "Akaitokuroi.Indietoolkit"
+      "Akaitokuroi.Indietoolkit",
+      "Unity.RenderPipelines.Core.Editor"
     ],
     "includePlatforms": [
         "Editor"
